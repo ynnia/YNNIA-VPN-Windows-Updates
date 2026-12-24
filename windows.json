@@ -1,8 +1,8 @@
 {
- "version": "1.1",
- "file": "YNNIA-VPN-Setup-1.1.exe",
- "size": 19174719,
- "sha256": "469ef10eb32403b7476805114137f0f89079ecf78b7f9f7119072c56d27f2d70",
- "notes": "وضعية الستيلث: بتخبّي إنك عم تستخدم Tor، وشغّالة لحالها\nTor أسرع باختيار الجسر، وبيتذكّر الأحسن\nإصلاح مهم: كان الاتصال يوقف إذا تبدّل الجسر أو الشبكة\nمواقع كانت تتأخر أو ما تفتح صارت تفتح\nحساب Proton المجاني بثلاث خطوات، لمين بدو سرعة\nشلنا صفحة القوانين",
- "sig": "tiiogdcDif/dOY0crcMgt0pT7ZMeC0filYgLe+r2u0IopBEa66msj9PZsuo87XViUItzqKOP/GSOmIQESJHXhxD8S9qjGh1OXIBTxzGBfqEA9dD7dicx34I79Y7UltIOtn+SuNluIzIVa/LmUpXKd23clSrkZhGFvjsFuzDhCQVQwuW+GVqPikubO6S13AEA9f57OHtnYxxCC/VhxUJKywT5h+ecOfl9aW5VntE+Gg7G3yN0TNwzkLt2j5iVO6KufPEIeqao5oeAnFA87S3wBo0VWZ0gV+qx/O6dJ9wPAfDDVFYmwMJm0QCYwb+pqLBd4WzKhDUh8P5rmR4oR//u7nqiMnlXCyaPQyRmBy1ppww1bWoGBrcuGPQ/fDlOb7bv8W5cc3f0Nak0HdLrkbWe3Mrv1+eT93cydGhhLbBkEAEN6Clemh63g0qeaze0q6utFaMoUcdYyFEEXCaAMkdjhEv0ea0Sto3e03Kcy7AQ6WuK972I+kRAtXjNeTPk5qze"
+ "version": "1.2",
+ "file": "YNNIA-VPN-Setup-1.2.exe",
+ "size": 19159129,
+ "sha256": "4120404febca20e4a06970d23fd40fc98c5fd341e193993e9001601ae3fdfd50",
+ "notes": "إصلاح مهم: التطبيق كان يقول \"الخدمة واقفة\" على الكمبيوترات العادية، وهلق بيشتغل بلا صلاحيات مدير",
+ "sig": "GFcnAPAaVDWup2Y+dGHcoLvRs2oaOQhTih4qCyapsqDrmro1Nsb5cqwnZqz4mL1naijE5LKrm8vD8tH2umCKHGAP8S1pcY8rwv0RH0MhPxWw94oopM9mlnu+UT1sSgIHC5rG5rPRSXU4Fa6lx47/qJzqYbIJZXrE38fDQDuiitCIHjF/ZdY3u9nNmSPx7lpxxbkaVvjcgaYpgV+ut3N7fM39XhT7iXJtrB0tYxiOJMmxzzQSXXu/YuEntZX5cWPN0X70uHXmPRMcGmzpwg8VxRTpSR4n9uiRwTfXtj4+rEW2IXUWXEJQEPl6qxIkbCZ1k/qr3Q8QKUIjPzLb7PJD5OUELPlmWXksId6CjLrQeB5X3WTcn1rvVqH9zW07P/wdzkPm8junLcirjKWEWzlsqxRW6c07ON4HHEEcr9vXK7lgSWasXt58v9mFIrDXePH11JCWZmDLsxlfypL44/DmznBnlSnqrV/Z2jE7dVdB8eX/ZugwbEt3Oa/xFfrjtPtp"
 }
